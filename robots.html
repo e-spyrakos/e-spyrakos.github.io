@@ -12,8 +12,9 @@ e<!DOCTYPE html>
     <style>
       .sim-gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin-top: 14px; }
       .sim-gallery figure { flex: 0 1 calc(50% - 9px); display: flex; flex-direction: column; justify-content: center; }
-      .sim-gallery img { display: block; width: 100%; height: auto; border-radius: 6px; }
+      .sim-gallery img, .sim-gallery video { display: block; width: 100%; height: auto; border-radius: 6px; }
       .sim-gallery figcaption { margin-top: 6px; font-size: 0.8em; font-weight: 600; }
+      @media (min-width: 701px) { .sim-gallery .sim-video { order: 1; } .sim-gallery .sim-video ~ figure:last-child { order: 2; } }
       @media (max-width: 700px) { .sim-gallery figure { flex-basis: 100%; } }
     </style>
 </head>
@@ -128,6 +129,13 @@ e<!DOCTYPE html>
           <figure>
             <a href="img/robots/mujoco_screenshots/without_ring_wheels/3_Nuclear_Pump_Hall.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/3_Nuclear_Pump_Hall.jpg" alt="AeroGaker without wheel-propeller legs in simulation: Nuclear Pump Hall" width="1400" height="788" loading="lazy"></a>
             <figcaption>Nuclear Pump Hall</figcaption>
+          </figure>
+          <figure class="sim-video">
+            <video controls muted playsinline preload="none" width="1280" height="720" poster="img/robots/mujoco_screenshots/web/AeroGaker_pump_hall_poster.jpg" aria-label="AeroGaker nuclear pump hall simulation video">
+              <source src="videos/AeroGaker_pump_hall_animation.mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+            <figcaption>Nuclear Pump Hall (Video)</figcaption>
           </figure>
           <figure>
             <a href="img/robots/mujoco_screenshots/without_ring_wheels/4_Search_and_Rescue.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/4_Search_and_Rescue.jpg" alt="AeroGaker without wheel-propeller legs in simulation: Search and Rescue" width="1400" height="788" loading="lazy"></a>

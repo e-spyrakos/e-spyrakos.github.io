@@ -9,6 +9,13 @@ e<!DOCTYPE html>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+      .sim-gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin-top: 14px; }
+      .sim-gallery figure { flex: 0 1 calc(50% - 9px); display: flex; flex-direction: column; justify-content: center; }
+      .sim-gallery img { display: block; width: 100%; height: auto; border-radius: 6px; }
+      .sim-gallery figcaption { margin-top: 6px; font-size: 0.8em; font-weight: 600; }
+      @media (max-width: 700px) { .sim-gallery figure { flex-basis: 100%; } }
+    </style>
 </head>
 <body class="dromoi-body">
   <!--HEADER Section-->
@@ -175,6 +182,57 @@ e<!DOCTYPE html>
           </div>
       </div>
 
+    </div>
+
+    <!--AeroGaker simulation images-->
+    <h1>AeroGaker in Simulation</h1>
+    <div class="robots-row">
+      <div class="robot-topic sim-topic">
+        <h3>With Ring Wheels</h3>
+        <div class="sim-gallery">
+          <figure>
+            <a href="img/robots/mujoco_screenshots/with_ring_wheels/1_Nuclear_Pump_Hall.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/with_ring_wheels/1_Nuclear_Pump_Hall.jpg" alt="AeroGaker with ring wheels in simulation: Nuclear Pump Hall" width="1400" height="788" loading="lazy"></a>
+            <figcaption>Nuclear Pump Hall</figcaption>
+          </figure>
+          <figure>
+            <a href="img/robots/mujoco_screenshots/with_ring_wheels/2_HighRise_Building.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/with_ring_wheels/2_HighRise_Building.jpg" alt="AeroGaker with ring wheels in simulation: High-Rise Building" width="1400" height="600" loading="lazy"></a>
+            <figcaption>High-Rise Building</figcaption>
+          </figure>
+          <figure>
+            <a href="img/robots/mujoco_screenshots/with_ring_wheels/3_Search_and_Rescue.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/with_ring_wheels/3_Search_and_Rescue.jpg" alt="AeroGaker with ring wheels in simulation: Search and Rescue" width="1400" height="788" loading="lazy"></a>
+            <figcaption>Search and Rescue</figcaption>
+          </figure>
+          <figure>
+            <a href="img/robots/mujoco_screenshots/with_ring_wheels/4_Apple_Orchard.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/with_ring_wheels/4_Apple_Orchard.jpg" alt="AeroGaker with ring wheels in simulation: Apple Orchard" width="1400" height="788" loading="lazy"></a>
+            <figcaption>Apple Orchard</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="robot-topic sim-topic">
+        <h3>Without Ring Wheels</h3>
+        <div class="sim-gallery">
+          <figure>
+            <a href="img/robots/mujoco_screenshots/without_ring_wheels/1_Museum.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/1_Museum.jpg" alt="AeroGaker without ring wheels in simulation: Museum" width="1400" height="788" loading="lazy"></a>
+            <figcaption>Museum</figcaption>
+          </figure>
+          <figure>
+            <a href="img/robots/mujoco_screenshots/without_ring_wheels/2_HighRise_Building.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/2_HighRise_Building.jpg" alt="AeroGaker without ring wheels in simulation: High-Rise Building" width="1400" height="600" loading="lazy"></a>
+            <figcaption>High-Rise Building</figcaption>
+          </figure>
+          <figure>
+            <a href="img/robots/mujoco_screenshots/without_ring_wheels/3_Nuclear_Pump_Hall.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/3_Nuclear_Pump_Hall.jpg" alt="AeroGaker without ring wheels in simulation: Nuclear Pump Hall" width="1400" height="788" loading="lazy"></a>
+            <figcaption>Nuclear Pump Hall</figcaption>
+          </figure>
+          <figure>
+            <a href="img/robots/mujoco_screenshots/without_ring_wheels/4_Search_and_Rescue.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/4_Search_and_Rescue.jpg" alt="AeroGaker without ring wheels in simulation: Search and Rescue" width="1400" height="788" loading="lazy"></a>
+            <figcaption>Search and Rescue</figcaption>
+          </figure>
+          <figure>
+            <a href="img/robots/mujoco_screenshots/without_ring_wheels/5_Apple_Orchard.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/5_Apple_Orchard.jpg" alt="AeroGaker without ring wheels in simulation: Apple Orchard" width="1400" height="788" loading="lazy"></a>
+            <figcaption>Apple Orchard</figcaption>
+          </figure>
+        </div>
+      </div>
     </div>
 </section>
 

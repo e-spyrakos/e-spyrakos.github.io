@@ -14,7 +14,7 @@ e<!DOCTYPE html>
       .sim-gallery figure { flex: 0 1 calc(50% - 9px); display: flex; flex-direction: column; justify-content: center; }
       .sim-gallery img, .sim-gallery video { display: block; width: 100%; height: auto; border-radius: 6px; }
       .sim-gallery figcaption { margin-top: 6px; font-size: 0.8em; font-weight: 600; }
-      @media (min-width: 701px) { .sim-gallery .sim-video { order: 1; } .sim-gallery .sim-video ~ figure:last-child { order: 2; } }
+      @media (min-width: 701px) { .sim-highrise { order: 1; } .sim-highrise ~ figure { order: 2; } .sim-highrise + figure { order: 0; } }
       @media (max-width: 700px) { .sim-gallery figure { flex-basis: 100%; } }
     </style>
 </head>
@@ -125,6 +125,13 @@ e<!DOCTYPE html>
           <figure>
             <a href="img/robots/mujoco_screenshots/without_ring_wheels/2_HighRise_Building.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/2_HighRise_Building.jpg" alt="AeroGaker without wheel-propeller legs in simulation: High-Rise Building" width="1400" height="600" loading="lazy"></a>
             <figcaption>High-Rise Building</figcaption>
+          </figure>
+          <figure class="sim-video sim-highrise">
+            <video controls muted playsinline preload="none" width="1280" height="720" poster="img/robots/mujoco_screenshots/web/AeroGaker_construction_poster.jpg" aria-label="AeroGaker high-rise construction inspection simulation video">
+              <source src="videos/AeroGaker_construction_animation.mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+            <figcaption>High-Rise Building (Video)</figcaption>
           </figure>
           <figure>
             <a href="img/robots/mujoco_screenshots/without_ring_wheels/3_Nuclear_Pump_Hall.png" target="_blank" rel="noopener"><img src="img/robots/mujoco_screenshots/web/without_ring_wheels/3_Nuclear_Pump_Hall.jpg" alt="AeroGaker without wheel-propeller legs in simulation: Nuclear Pump Hall" width="1400" height="788" loading="lazy"></a>
